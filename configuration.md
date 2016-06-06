@@ -11,7 +11,7 @@ The main option of BootCTR9 itself are in the [BOOTCTR9] region of your configur
 | Name                  | Description                                     | Default Value |
 | --------------------- | ----------------------------------------------  | ------------- |
 | key_delay             | Time in ms to wait for a button press           | 0             |
-| enableAutosoftboot    | Enable or disable the automatic selection of the latest selected configuration on softboot (for example KEY_UP) |                                                         | 0             |
+| enableAutosoftboot    | Enable or disable the automatic selection of the latest selected configuration on softboot (for example KEY_UP)                                                           | 0             |
 | enableSoftbootSplash  | Enable or disable splashes and animation on softboot | 0        |
 | boot_splash           | Enables or disables the splash or animation that is shown while waiting for a button press. This also defines the type of media that is shown                         | 0             |
 | boot_splash_image     | Path to the image or animation you want to use as boot splash | |
