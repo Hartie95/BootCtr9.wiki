@@ -8,17 +8,17 @@ To know what it should load and do, BootCTR9 needs a configuration file, that's 
 
 The main option of BootCTR9 itself are in the [BOOTCTR9] region of your configuration 
 
-| Name                  | Description                                 |
-| --------------------- | -----------                                 |
-| key_delay             | Time in ms to wait for a button press           |
-| enableAutosoftboot    | Enable or disable the automatic selection of the latest selected configuration on softboot (for example KEY_UP) |
-| enableSoftbootSplash  | Enable or disable splashes and animation on softboot |
-| boot_splash           | Enables or disables the splash or animation that is shown while waiting for a button press. This also defines the type of media that is shown |
-| boot_splash_image     | Path to the image or animation you want to use as boot splash |
-| fileLog               | Enables or disables the logging to a file |
-| screenLog             | Enable or disable the printing of debug output to the screen |
-| screenEnabled         | Enable or disable the Screen at boot |
-| screenBrightness      | Set the screen brightness used while BootCTR9 is running |
+| Name                  | Description                                     | Default Value |
+| --------------------- | ----------------------------------------------  | ------------- |
+| key_delay             | Time in ms to wait for a button press           | 0             |
+| enableAutosoftboot    | Enable or disable the automatic selection of the latest selected configuration on softboot (for example KEY_UP) |                                                         | 0             |
+| enableSoftbootSplash  | Enable or disable splashes and animation on softboot | 0        |
+| boot_splash           | Enables or disables the splash or animation that is shown while waiting for a button press. This also defines the type of media that is shown                         | 0             |
+| boot_splash_image     | Path to the image or animation you want to use as boot splash | |
+| fileLog               | Enables or disables the logging to a file       | 0             |
+| screenLog             | Enable or disable the printing of debug output to the screen | 0 |
+| screenEnabled         | Enable or disable the Screen at boot            | 0             | 
+| screenBrightness      | Set the screen brightness used while BootCTR9 is running | 0xFF |
 
 ## Payload configuration
 
