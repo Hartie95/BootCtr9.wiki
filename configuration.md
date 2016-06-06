@@ -4,25 +4,29 @@ To know what it should load and do, BootCTR9 needs a configuration file, that's 
 
 ## Payload configuration
 
-path
-delay
-payload
-offset
-splash
-splash_image
-enableSoftbootSplash
-screenEnabled
-screenBrightness
-enablePathFix
+| Name                  | Description |
+| --------------------- | ------------|
+| path                  | Description |
+| delay                 | Description |
+| payload                 | Description |
+| offset                 | Description |
+| splash                 | Description |
+| splash_image                 | Description |
+| enableSoftbootSplash                 | Description |
+| screenEnabled                 | Description |
+| screenBrightness                 | Description |
+| enablePathFix                 | Description |
 
 ## BootCTR9s main configuration
 
-key_delay
-boot_splash
-boot_splash_image
-enableSoftbootSplash
-enableAutosoftboot
-fileLog
-screenLog
-screenEnabled
-screenBrightness
+| Name                  | Description |
+| --------------------- | ----------- |
+| key_delay                 | Description |
+| boot_splash                 | Description |
+| boot_splash_image                 | Description |
+| enableSoftbootSplash                 | Description |
+| enableAutosoftboot                 | Description |
+| fileLog                 | Description |
+| screenLog                 | Description |
+| screenEnabled                 | Description |
+| screenBrightness                 | Description |
