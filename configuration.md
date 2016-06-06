@@ -37,7 +37,7 @@ This category allows you to defines on which buttonpress which payload is loaded
 | screenBrightness      | Sets the payloads screen brightness                                            | 0xFF          |
 | enablePathFix         | This got included mainly for LumaCFW and allows you to simple drag and drop lumas payload to your SD-card, without the need to always use the path changer.                                           | 0             |
 
-## splashtypes
+## Splash types
 
 | Value | Result                                                                               |
 | ----- | ------------------------------------------------------------------------------------ |
