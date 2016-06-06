@@ -4,7 +4,7 @@
 
 There are two official supported way you could use BootCTR9, using the "arm9bootloader.bin" and BootCTR9s a9lh fork, or using the "arm9loaderhax.bin" for normal a9lh forks. Besides this it should be possible to use BootCTR9 with other ways to load arm9 payloads, if you are able to load it from payload address 0.
 
-Beside the payload itself you need to always put an boot_config.ini in one of the supported folders on your SD-card. This configuration file is needed to tell BootCTR9 which payload it should load in which case, and to configure all the other features of BootCTR9.
+Beside the payload itself you need to always put an boot_config.ini in one of the supported folders on your SD-card. This configuration file is needed to tell BootCTR9 which payload it should load in which case, and to configure all the other features of BootCTR9. For more informations about the configuration file, check out its [wiki page](configuration)
 
 ## Normal a9lh + arm9loaderhax.bin
 
@@ -25,6 +25,10 @@ The supported folders are the following:
 * /
 
 ## Splashscreens and Animations
+
+To use splashscreens and animations, you simple need to set "splash" for an payload splash and "boot_splash" for an generell BootCTR9 splash (check out the [configuration Page](configuration) for the values).
+After this set "splash_image" or "boot_splash_image" to the filepath of your splashimage or animation.
+For animations its also possible to set the framerate, for this the bootloader searches for an binary file named "[animationpath].cfg". While its in theory possible to use animations with high framerates, the SD-cards read-speed is very limited, so that its possible that you need to use a lower framerate for your animation.
 
 ## File structure
 
