@@ -5,4 +5,5 @@ Welcome to the BootCtr9 wiki!
 * [The Configuration File](Configuration)
 * [The arm9loaderhax fork](a9lh-fork)
 * [The ARM11 API](Arm11API)
+* [FAQ](FAQ)
 * [Who helped to create this](Credits)
