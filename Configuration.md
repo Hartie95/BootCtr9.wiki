@@ -57,9 +57,7 @@ This category allows you to defines on which buttonpress which payload is loaded
 | [KEY_(x)]    | This section is loaded when pressing button (x).                 |
 
 Available Keys:
-* Common keys: KEY_A, KEY_B, KEY_X, KEY_Y,
-* KEY_L, KEY_R, 
-* KEY_SELECT, KEY_START
+* Common keys: KEY_A, KEY_B, KEY_X, KEY_Y, KEY_L, KEY_R, KEY_SELECT, KEY_START
 * D-PAD: KEY_DUP, KEY_DDOWN, KEY_DLEFT, KEY_DRIGHT.
 
 ## Example configuration
@@ -68,14 +66,11 @@ Available Keys:
 ;Comments starts with ";" or "#", so you need to remove it first to the
 ;line actually do something.
 
-;configuration with enabled screen init on boot and ascii boot Image
+;configuration with ascii boot Image
 ;You have also 1 sec to press the button for the payload you want to boot
 [BOOTCTR9]
-screenEnabled = 1
 key_delay = 1000
 boot_splash = 3
-;boot_splash_image = /Splashes/image2.bin
-screenBrightness = 0xFF
 enableAutosoftboot = 1
 
 ;luma with BootAnimation and enabled Pathfix
@@ -104,14 +99,9 @@ splash = 1
 
 ;Each key can be defined using a section, like the example below. Section
 ;names must be ALL caps, and between "[]". Valid keys:
-;  * Common keys: KEY_A, KEY_B, KEY_X, KEY_Y, KEY_L, KEY_R, KEY_SELECT,
-;  KEY_START.
-;  * D-PAD: KEY_DUP, KEY_DDOWN, KEY_DLEFT, KEY_DRIGHT.
 ;You MUST set at least "path" for each section, and it is the ONLY option you
 ;should set in the majority of cases.
-;You may pass .dat/.bin payload, the file type is detect
-;automatically based on extension. Double check the path, since it must be
-;correct (including caps).
+;Double check the path, since it must be correct (including caps).
 ;Boot examples for almost every CFW out there.
 ;You can use only binary (.bin, .dat) payloads
 ;[KEY_A]
