@@ -19,6 +19,8 @@ BootCTR9 Dev Builds are frequently released on gbatemp, check out the arm9loader
 
 #### Files
 
+Some files are needed in order to make the setup compilable, be sure to put the following files in the **data_input** folder, you have to find them on your own:
+
 | Name                  | Description                                    | SHA-256                                   |
 | --------------------- | ---------------------------------------------- | ----------------------------------------- |
 | **new3ds10.firm**     | New3DS NATIVE_FIRM from system version 10.2.   | d253c1cc0a5ffac6b383dac1827cfb3b2d3d566c6a1a8e5254e389c2950623e5 |
