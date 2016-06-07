@@ -47,13 +47,20 @@ This category allows you to defines on which buttonpress which payload is loaded
 | 3     | An Splash images it used, if its not loadable an ASCII splash is used as fallback    |
 | 4     | An animation it used, if its not loadable an ASCII splash is used as fallback        |
 
-## Available buttons
+## Available configuration sections
 
-Common keys: KEY_A, KEY_B, KEY_X, KEY_Y,
- KEY_L, KEY_R, 
-KEY_SELECT, KEY_START
+| section name | Description                                                      |
+| ------------ | ---------------------------------------------------------------- |
+| [BOOTCTR9]   | This is the configuration for the bootloader itself              | 
+| [Global]     | This allows to override default values for all payload sections  |
+| [Default]    | Default Configuration, used when no button is pressed            |
+| [KEY_(x)]    | This section is loaded when pressing button (x).                 |
 
-D-PAD: KEY_DUP, KEY_DDOWN, KEY_DLEFT, KEY_DRIGHT.
+Available Keys:
+* Common keys: KEY_A, KEY_B, KEY_X, KEY_Y,
+* KEY_L, KEY_R, 
+* KEY_SELECT, KEY_START
+* D-PAD: KEY_DUP, KEY_DDOWN, KEY_DLEFT, KEY_DRIGHT.
 
 ## Example configuration
 
