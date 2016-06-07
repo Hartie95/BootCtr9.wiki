@@ -12,3 +12,4 @@
 * bilis/b1l1s for his screen init code, and work on inegrating it into stage 2
 * dark_samus for work on integrating screen init into stage 2
 * m45t3r for the base BootCTR version as .3dsx
+* delibles for the base implementation of arm9loaderhax
