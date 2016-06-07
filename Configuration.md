@@ -10,7 +10,7 @@ The main option of BootCTR9 itself are in the [BOOTCTR9] region of your configur
 
 | Name                  | Description                                     | Default Value |
 | --------------------- | ----------------------------------------------  | ------------- |
-| key_delay             | Time in ms to wait for a button press           | 100             |
+| key_delay             | Time in ms to wait for a button press           | 100           |
 | enableAutosoftboot    | Enable or disable the automatic selection of the latest selected configuration on softboot (for example KEY_UP)                                                           | 0             |
 | enableSoftbootSplash  | Enable or disable splashes and animation on softboot | 0        |
 | boot_splash           | Enables or disables the splash or animation that is shown while waiting for a button press. This also defines the type of media that is shown                         | 0             |
@@ -47,3 +47,88 @@ This category allows you to defines on which buttonpress which payload is loaded
 | 3     | An Splash images it used, if its not loadable an ASCII splash is used as fallback    |
 | 4     | An animation it used, if its not loadable an ASCII splash is used as fallback        |
 
+## Available buttons
+
+Common keys: KEY_A, KEY_B, KEY_X, KEY_Y,
+ KEY_L, KEY_R, 
+KEY_SELECT, KEY_START
+
+D-PAD: KEY_DUP, KEY_DDOWN, KEY_DLEFT, KEY_DRIGHT.
+
+## Example configuration
+
+``` ini
+;Comments starts with ";" or "#", so you need to remove it first to the
+;line actually do something.
+
+;configuration with enabled screen init on boot and ascii boot Image
+;You have also 1 sec to press the button for the payload you want to boot
+[BOOTCTR9]
+screenEnabled = 1
+screenLog = 0
+fileLog = 0
+key_delay = 1000
+boot_splash = 3
+;boot_splash_image = /arm9loaderhax/image2.bin
+screenBrightness = 0xFF
+enableAutosoftboot = 1
+enableSoftbootSplash = 0
+
+;luma with BootAnimation and enabled Pathfix
+[DEFAULT]
+path = /Payloads/luma.bin
+delay = 1000
+offset = 0
+payload = -1
+splash = 4
+splash_image = /animations/anim
+screenBrightness = 0x30
+enableSoftbootSplash = 0
+enablePathFix = 1
+
+;cakes.dat with splash screen and offset
+[KEY_R]
+path = /Cakes.dat
+delay = 1000
+offset = 0x12000
+payload = -1
+screenEnabled = 1
+splash = 3
+splash_image = /arm9loaderhax/splash/splash.bin
+
+;Reinand.dat with offset and ascii splash
+[KEY_DUP]
+path = /ReiNand.dat
+delay = 1000
+offset = 0x12000
+payload = 1
+splash = 1
+screenEnabled = 1
+
+;Each key can be defined using a section, like the example below. Section
+;names must be ALL caps, and between "[]". Valid keys:
+;  * Common keys: KEY_A, KEY_B, KEY_X, KEY_Y, KEY_L, KEY_R, KEY_SELECT,
+;  KEY_START.
+;  * D-PAD: KEY_DUP, KEY_DDOWN, KEY_DLEFT, KEY_DRIGHT.
+;You MUST set at least "path" for each section, and it is the ONLY option you
+;should set in the majority of cases.
+;You may pass .dat/.bin payload, the file type is detect
+;automatically based on extension. Double check the path, since it must be
+;correct (including caps).
+
+
+;Boot examples for almost every CFW out there.
+;You can use only binary (.bin, .dat) payloads
+;[KEY_A]
+;path = /rxTools/sys/code.bin
+;[KEY_B]
+;path = /Cakes.dat
+;[KEY_Y]
+;path = /ReiNand.dat
+
+;An important remark: the majority of CFWs set L button to show menu instead
+;of autobooting. So it is generally a bad idea to set L button to CFW boot, 
+;but if you use a delay, you have time to release the key so the CFW menu will 
+;not be shown.
+
+```
