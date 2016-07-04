@@ -8,17 +8,19 @@ To know what it should load and do, BootCTR9 needs a configuration file, that's 
 
 The main option of BootCTR9 itself are in the [BOOTCTR9] region of your configuration 
 
-| Name                  | Description                                     | Default Value |
-| --------------------- | ----------------------------------------------  | ------------- |
-| key_delay             | Time in ms to wait for a button press           | 100           |
-| enableAutosoftboot    | Enable or disable the automatic selection of the latest selected configuration on softboot (for example KEY_UP)                                                           | 0             |
-| enableSoftbootSplash  | Enable or disable splashes and animation on softboot | 0        |
-| boot_splash           | Enables or disables the splash or animation that is shown while waiting for a button press. This also defines the type of media that is shown                         | 0             |
-| boot_splash_image     | Path to the image or animation you want to use as boot splash | |
-| fileLog               | Enables or disables the logging to a file       | 0             |
-| screenLog             | Enable or disable the printing of debug output to the screen | 0 |
-| screenEnabled         | Enable or disable the Screen at boot            | 1             | 
-| screenBrightness      | Set the screen brightness used while BootCTR9 is running | 0xFF |
+| Name                  | Description                                                   | Default Value |
+| --------------------- | ------------------------------------------------------------- | ------------- |
+| key_delay             | Time in ms to wait for a button press                         | 100           |
+| bootPassword          | The password needed to load a non default payload. The max-length should be arround 10 Keys. The password needs to by defined by KEY_* seperated by a space. example: KEY_X KEY_X KEY_A |            |
+| enableAutosoftboot    | Enable or disable the automatic selection of the latest selected configuration on softboot (for example KEY_UP)                                                                         | 0             |
+| enableArm9CompanionBoot | Enables or disables the autoatic booting of an payload defined in the "COMPANION" section. This payload will be renamed after execution to PAYLOADNAME.old. This aption is mostly ineressting for developers of arm9 Payloads.                                                                               |               |
+| enableSoftbootSplash  | Enable or disable splashes and animation on softboot          | 0             |
+| boot_splash           | Enables or disables the splash or animation that is shown while waiting for a button press. This also defines the type of media that is shown                                       | 0             |
+| boot_splash_image     | Path to the image or animation you want to use as boot splash |               |
+| fileLog               | Enables or disables the logging to a file                     | 0             |
+| screenLog             | Enable or disable the printing of debug output to the screen  | 0             |
+| screenEnabled         | Enable or disable the Screen at boot                          | 1             | 
+| screenBrightness      | Set the screen brightness used while BootCTR9 is running      | 0xFF          |
 
 ## Payload configuration
 
