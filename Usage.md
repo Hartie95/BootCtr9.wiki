@@ -28,7 +28,13 @@ The supported folders are the following:
 
 To use splashscreens and animations, you simple need to set "splash" for an payload splash and "boot_splash" for an generell BootCTR9 splash (check out the [configuration Page](Configuration) for the values).
 After this set "splash_image" or "boot_splash_image" to the filepath of your splashimage or animation.
-For animations its also possible to set the framerate, for this the bootloader searches for an binary file named "[animationpath].cfg". While its in theory possible to use animations with high framerates, the SD-cards read-speed is very limited, so that its possible that you need to use a lower framerate for your animation.
+For animations its also possible to set the framerate, for this the bootloader searches for a **plaintext file named "[animationpath].cfg"** or a **binary file named "[animationpath].cfgb"**.
+
+The first two characters of the **plaintext configuration** will be used for the framerate, and after that "lzd" will identify an compressed animation.
+
+In an **binary configuration**, the first Byte will be used as Framerate, and setting the second byte to 1 will identify compressed animations.
+
+While its in theory possible to use animations with high framerates, the SD-cards read-speed is very limited, so that its possible that you need to use a lower framerate for your animation.
 
 ## File structure
 
