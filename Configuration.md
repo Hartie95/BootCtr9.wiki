@@ -74,6 +74,14 @@ Available Keys:
 key_delay = 1000
 boot_splash = 3
 enableAutosoftboot = 1
+enableArm9CompanionBoot = 1
+
+;Section to allow a9lh net companion payload auto booting
+[COMPANION]
+path = /a9nc.bin
+delay = 100
+offset = 0
+payload = -1
 
 ;luma with BootAnimation and enabled Pathfix
 [DEFAULT]
