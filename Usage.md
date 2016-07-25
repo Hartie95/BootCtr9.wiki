@@ -36,6 +36,8 @@ In an **binary configuration**, the first Byte will be used as Framerate, and se
 
 While its in theory possible to use animations with high framerates, the SD-cards read-speed is very limited, so that its possible that you need to use a lower framerate for your animation.
 
+To **stop an animation** before it's finished, you jest need to press [START]+[SELECT].
+
 ## File structure
 
 Besides the payload and configuration file, you are completely free to organize your files, the way you want to, but a good way to do it would be something like this:
