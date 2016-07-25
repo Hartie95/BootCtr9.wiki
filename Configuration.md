@@ -51,12 +51,13 @@ This category allows you to defines on which buttonpress which payload is loaded
 
 ## Available configuration sections
 
-| section name | Description                                                      |
-| ------------ | ---------------------------------------------------------------- |
-| [BOOTCTR9]   | This is the configuration for the bootloader itself              | 
-| [Global]     | This allows to override default values for all payload sections  |
-| [Default]    | Default Configuration, used when no button is pressed            |
-| [KEY_(x)]    | This section is loaded when pressing button (x).                 |
+| Section name | Description                                                                  |
+| ------------ | ---------------------------------------------------------------------------- |
+| [BOOTCTR9]   | This is the configuration for the bootloader itself                          | 
+| [Global]     | This allows to override default values for all payload sections              |
+| [Default]    | Default Configuration, used when no button is pressed                        |
+| [COMPANION]  | This section is used for a9lh netloader companion payload configurations     |
+| [KEY_(x)]    | This section is loaded when pressing button (x).                             |
 
 Available Keys:
 * Common keys: KEY_A, KEY_B, KEY_X, KEY_Y, KEY_L, KEY_R, KEY_SELECT, KEY_START
