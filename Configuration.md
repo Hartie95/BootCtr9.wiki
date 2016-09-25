@@ -44,10 +44,10 @@ This category allows you to defines on which buttonpress which payload is loaded
 | Value | Result                                                                               |
 | ----- | ------------------------------------------------------------------------------------ |
 | 0     | The splash screen is disabled                                                        |
-| 1     | An Splash images it used                                                             |
+| 1     | A Splash image is used                                                               |
 | 2     | An ASCII splash is shown                                                             |
-| 3     | An Splash images it used, if its not loadable an ASCII splash is used as fallback    |
-| 4     | An animation it used, if its not loadable an ASCII splash is used as fallback        |
+| 3     | A Splash image is used, if its not loadable, an ASCII splash is used as fallback     |
+| 4     | An animation is used, if its not loadable, an ASCII splash is used as fallback       |
 
 ## Available configuration sections
 
