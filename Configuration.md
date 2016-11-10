@@ -54,8 +54,8 @@ This category allows you to defines on which buttonpress which payload is loaded
 | Section name | Description                                                                  |
 | ------------ | ---------------------------------------------------------------------------- |
 | [BOOTCTR9]   | This is the configuration for the bootloader itself                          | 
-| [Global]     | This allows to override default values for all payload sections              |
-| [Default]    | Default Configuration, used when no button is pressed                        |
+| [GLOBAL]     | This allows to override default values for all payload sections              |
+| [DEAULT]     | Default Configuration, used when no button is pressed                        |
 | [COMPANION]  | This section is used for a9lh netloader companion payload configurations     |
 | [KEY_(x)]    | This section is loaded when pressing button (x).                             |
 
