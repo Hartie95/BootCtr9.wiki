@@ -24,7 +24,8 @@ The main option of BootCTR9 itself are in the [BOOTCTR9] region of your configur
 
 ## Payload configuration
 
-This category allows you to defines on which buttonpress which payload is loaded. It also defines how BootCTR9 should load it. 
+This category allows you to define on which buttonpress which payload is loaded. It also defines how BootCTR9 should load it.  
+**Tip: To make it easier to boot luma config additionaly add KEY_SELECT for the luma payload (read the example configuration at the end for more).**
 
 | Name                  | Description                                                                    | Default Value |
 | --------------------- | ------------------------------------------------------------------------------ | ------------- |
@@ -55,7 +56,7 @@ This category allows you to defines on which buttonpress which payload is loaded
 | ------------ | ---------------------------------------------------------------------------- |
 | [BOOTCTR9]   | This is the configuration for the bootloader itself                          | 
 | [GLOBAL]     | This allows to override default values for all payload sections              |
-| [DEAULT]     | Default Configuration, used when no button is pressed                        |
+| [DEFAULT]     | Default Configuration, used when no button is pressed                        |
 | [COMPANION]  | This section is used for a9lh netloader companion payload configurations     |
 | [KEY_(x)]    | This section is loaded when pressing button (x).                             |
 
@@ -107,6 +108,26 @@ path = /ReiNand.dat
 delay = 1000
 offset = 0x12000
 splash = 1
+
+;ARM9 Payloads
+;Luma3DS CFW
+[KEY_L]
+path = /arm9loaderhax/Payloads/luma.bin
+;Luma3DS CFW config (to easier boot the luma config)
+[KEY_SELECT]
+path = /arm9loaderhax/Payloads/luma.bin
+;Decrypt9WIP
+[KEY_X]
+path = /arm9loaderhax/Payloads/Decrypt9WIP.bin
+;EmuNAND9
+[KEY_Y]
+path = /arm9loaderhax/Payloads/EmuNAND9.bin
+;Hourglass9
+[KEY_START]
+path = /arm9loaderhax/Payloads/Hourglass9.bin
+;SafeMode9
+[KEY_B]
+path = /arm9loaderhax/Payloads/SafeMode9.bin
 
 ;Each key can be defined using a section, like the example below. Section
 ;names must be ALL caps, and between "[]". Valid keys:
