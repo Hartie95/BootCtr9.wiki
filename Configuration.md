@@ -20,8 +20,8 @@ The main option of BootCTR9 itself are in the [BOOTCTR9] region of your configur
 | fileLog               | Enables or disables the logging to a file                     | 0             |
 | screenLog             | Enable or disable the printing of debug output to the screen  | 0             |
 | screenEnabled         | Enable or disable the Screen at boot                          | 1             | 
-| screenBrightness      | Set the screen brightness used while BootCTR9 is running      | 0xFF          |
-
+| screenBrightness      | Set the screen brightness used while BootCTR9 is running. [List of available brightnesslevels](https://docs.google.com/spreadsheets/d/1hZ9QfDdIVrpZqtnCYAd8uDWvlNZB35Q8oGDyU09R0HQ/pubhtml?gid=0&single=true)      | 0xFF          |
+              
 ## Payload configuration
 
 This category allows you to define on which buttonpress which payload is loaded. It also defines how BootCTR9 should load it.  
@@ -37,7 +37,7 @@ This category allows you to define on which buttonpress which payload is loaded.
 | splash                | Enables or disables the splash or animation that is shown before the delay and jumping to the payload. This also defines the type of media that is shown                                               | 0             |
 | splash_image          | Path to the image or animation you want to use as splash image for the payload |               |
 | screenEnabled         | Enables or disables the screen when jumping to the screen                      | 1             |
-| screenBrightness      | Sets the payloads screen brightness                                            | 0xFF          |
+| screenBrightness      | Sets the payloads screen brightness. [List of available brightnesslevels](https://docs.google.com/spreadsheets/d/1hZ9QfDdIVrpZqtnCYAd8uDWvlNZB35Q8oGDyU09R0HQ/pubhtml?gid=0&single=true)                                           | 0xFF          |
 | enablePathFix         | This got included mainly for LumaCFW and allows you to simple drag and drop lumas payload to your SD-card, without the need to always use the path changer.                                           | 0             |
 
 ## Splash types
