@@ -58,7 +58,7 @@ This category allows you to define on which buttonpress which payload is loaded.
 | [GLOBAL]     | This allows to override default values for all payload sections              |
 | [DEFAULT]     | Default Configuration, used when no button is pressed                        |
 | [COMPANION]  | This section is used for a9lh netloader companion payload configurations     |
-| [KEY_(x)]    | This section is loaded when pressing button (x).                             |
+| [KEY_X]    | This section is loaded when pressing button X.                             |
 
 Available Keys:
 * Common keys: KEY_A, KEY_B, KEY_X, KEY_Y, KEY_L, KEY_R, KEY_SELECT, KEY_START
