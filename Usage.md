@@ -41,8 +41,8 @@ To **stop an animation** before it's finished, you jest need to press [START]+[S
 ## File structure
 
 Besides the payload and configuration file, you are completely free to organize your files, the way you want to, but a good way to do it would be something like this:
-* /(arm9loaderhaxfodler)/Payloads/
-* /(arm9loaderhaxfodler)/Splashscreens/
-* /(arm9loaderhaxfodler)/Animations/
-* /(arm9loaderhaxfodler)/boot_config.ini
-* /(arm9loaderhaxfodler)/arm9bootloader.bin (if needed)
+* /(arm9loaderhaxfolder)/Payloads/
+* /(arm9loaderhaxfolder)/Splashscreens/
+* /(arm9loaderhaxfolder)/Animations/
+* /(arm9loaderhaxfolder)/boot_config.ini
+* /(arm9loaderhaxfolder)/arm9bootloader.bin (if needed)
