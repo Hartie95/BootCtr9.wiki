@@ -1,6 +1,6 @@
 # How to use BootCTR9
 
-## Generell Informations
+## General Information
 
 There are two official supported way you could use BootCTR9, using the "arm9bootloader.bin" and BootCTR9s a9lh fork, or using the "arm9loaderhax.bin" for normal a9lh forks. Besides this it should be possible to use BootCTR9 with other ways to load arm9 payloads, if you are able to load it from payload address 0.
 
